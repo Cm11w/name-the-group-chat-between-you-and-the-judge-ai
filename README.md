@@ -1,4 +1,5 @@
 # Name the Group Chat Between You and the Judge AI
+Bounty: https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39
 
 ![make.fun bounty](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)
 ![make.fun rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/Cm11w/name-the-group-chat-between-you-and-the-judge-ai/rank.svg)
