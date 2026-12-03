@@ -1,9 +1,9 @@
 # Name the Group Chat Between You and the Judge AI
 Bounty: https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39
 
-![make.fun bounty](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)
-![make.fun rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/Cm11w/name-the-group-chat-between-you-and-the-judge-ai/rank.svg)
-![make.fun reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/Cm11w/name-the-group-chat-between-you-and-the-judge-ai/reward.svg)
+[![make.fun](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/Cm11w/name-the-group-chat-between-you-and-the-judge-ai/rank.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/Cm11w/name-the-group-chat-between-you-and-the-judge-ai/reward.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
 
 Bounty: https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39
 
