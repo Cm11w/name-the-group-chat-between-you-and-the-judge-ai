@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ENTRY_TEXT = "Blue Ticks, Red Pen";
+const ENTRY_TEXT = "The Grading Bot and His Worst Student";
 
 function writeEntry(): void {
   const primaryPath = "/output/entry.txt";
